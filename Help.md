@@ -14,6 +14,6 @@ The "Backup" button at the top is enabled whenever the game's active save is not
 
 The world analyzer shows which items you haven't collected yet from each event in your world. If you have multiple characters, you can select them from the dropdown box at the top. Each character's campaign world and adventure mode world are listed under the corresponding tabs. For the active save, this window updates automatically when the game saves.
 
-![](https://i.redd.it/l7wigb5e4om31.png)
+![](https://github.com/Razzmatazzz/RemnantSaveManager/raw/master/Images/RSM2.png)
 
-You can set whether to automatically backup, the minimum number of minutes between automatic backups, and the maximum number of backups to keep. You can also choose where to your backup saves should be stored (not pictured).
+You can set whether to automatically backup, the minimum number of minutes between automatic backups, and the maximum number of backups to keep. You can also choose where to your backup saves should be stored.
