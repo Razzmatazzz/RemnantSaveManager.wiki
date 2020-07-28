@@ -4,7 +4,7 @@
 3. Run RemnantSaveManager.exe
 
 # How to use
-![](https://i.redd.it/cgjf755s3om31.png)
+![](https://raw.githubusercontent.com/Razzmatazzz/RemnantSaveManager/master/Images/RSM1.png)
 
 When you launch the program, you'll see this main view listing the current save backups (you won't have any backups at first). The "Name" column defaults to the numerical timestamp of when the save was created. You can change the name by double-clicking in that cell and typing in something new. The "Progression" column gives you a rough indication of how far the characters in that save have progressed (named by archetype). The number represents the total number of traits, armor pieces, weapons, and trinkets that character has collected. The "Keep" column is to mark particular backup saves that you want to keep so they aren't automatically deleted when the maximum number of backup saves is reached. The "Active" column indicates if a backup is also the currently active game save.
 
