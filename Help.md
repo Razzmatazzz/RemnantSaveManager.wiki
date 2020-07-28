@@ -4,13 +4,13 @@
 3. Run RemnantSaveManager.exe
 
 # How to use
-![](https://raw.githubusercontent.com/Razzmatazzz/RemnantSaveManager/master/Images/RSM1.png)
+![](https://github.com/Razzmatazzz/RemnantSaveManager/raw/master/Images/RSM4.png)
 
 When you launch the program, you'll see this main view listing the current save backups (you won't have any backups at first). The "Name" column defaults to the numerical timestamp of when the save was created. You can change the name by double-clicking in that cell and typing in something new. The "Progression" column gives you a rough indication of how far the characters in that save have progressed (named by archetype). The number represents the total number of traits, armor pieces, weapons, and trinkets that character has collected. The "Keep" column is to mark particular backup saves that you want to keep so they aren't automatically deleted when the maximum number of backup saves is reached. The "Active" column indicates if a backup is also the currently active game save.
 
 The "Backup" button at the top is enabled whenever the game's active save is not backed up. The "Restore" button is enabled when a backup is selected that is not the active save. Clicking Restore will make the currently selected backup the active game save. If you right-click a backup, you get the option to launch the World Analyzer for that save or to delete the backup. The magnifying/orb button in the upper right launches the World Analyzer for the game's active save. The folder button opens the folder where your backup saves are stored.
 
-![](https://i.redd.it/e8q3woh24om31.png)
+![](https://github.com/Razzmatazzz/RemnantSaveManager/raw/master/Images/RSM_Analyzer.png)
 
 The world analyzer shows which items you haven't collected yet from each event in your world. If you have multiple characters, you can select them from the dropdown box at the top. Each character's campaign world and adventure mode world are listed under the corresponding tabs. For the active save, this window updates automatically when the game saves.
 
