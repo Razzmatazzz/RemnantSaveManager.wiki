@@ -12,7 +12,7 @@ The green icon in the bottom left indicates that the latest save is backed up. T
 
 ![](https://github.com/Razzmatazzz/RemnantSaveManager/raw/master/Images/RSM_Analyzer.png)
 
-The world analyzer shows which items you haven't collected yet from each event in your world. If you have multiple characters, you can select them from the dropdown box at the top. Each character's campaign world and adventure mode world are listed under the corresponding tabs. For the active save, this window updates automatically when the game saves. You can adjust the size of the font in the analyzer using the slider.
+The world analyzer shows which items you haven't collected yet from each event in your world. The item locations aren't necessarily exact but represent the best estimate of where you can find them. An item may be listed as appearing in a dungeon when it's actually located in the overworld. If you have multiple characters, you can select them from the dropdown box at the top. Each character's campaign world and adventure mode world are listed under the corresponding tabs. For the active save, this window updates automatically when the game saves. You can adjust the size of the font in the analyzer using the slider.
 
 ![](https://github.com/Razzmatazzz/RemnantSaveManager/raw/master/Images/RSM2.png)
 
